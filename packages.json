@@ -719,5 +719,20 @@
     "package": "BCDating",
     "url": "https://github.com/renova-r/BCDating",
     "branch": "renova-0.9.8.9001"
+  },
+  {
+    "package": "BLRPM",
+    "url": "https://github.com/renova-r/BLRPM",
+    "branch": "renova-1.0.9001"
+  },
+  {
+    "package": "CorBin",
+    "url": "https://github.com/renova-r/CorBin",
+    "branch": "renova-1.0.0.9001"
+  },
+  {
+    "package": "ELMSO",
+    "url": "https://github.com/renova-r/ELMSO",
+    "branch": "renova-1.0.1.9001"
   }
 ]
