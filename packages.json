@@ -759,5 +759,105 @@
     "package": "BoolFilter",
     "url": "https://github.com/renova-r/BoolFilter",
     "branch": "renova-1.0.0.9001"
+  },
+  {
+    "package": "BRETIGEA",
+    "url": "https://github.com/renova-r/BRETIGEA",
+    "branch": "renova-1.0.3.9001"
+  },
+  {
+    "package": "BioCircos",
+    "url": "https://github.com/renova-r/BioCircos",
+    "branch": "renova-0.3.4.9001"
+  },
+  {
+    "package": "CDVineCopulaConditional",
+    "url": "https://github.com/renova-r/CDVineCopulaConditional",
+    "branch": "renova-0.1.1.9001"
+  },
+  {
+    "package": "CIplot",
+    "url": "https://github.com/renova-r/CIplot",
+    "branch": "renova-1.0.9001"
+  },
+  {
+    "package": "Cluster.OBeu",
+    "url": "https://github.com/renova-r/Cluster.OBeu",
+    "branch": "renova-1.2.3.9001"
+  },
+  {
+    "package": "DTDA.cif",
+    "url": "https://github.com/renova-r/DTDA.cif",
+    "branch": "renova-1.0.2.9001"
+  },
+  {
+    "package": "GIFTr",
+    "url": "https://github.com/renova-r/GIFTr",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "GRCdata",
+    "url": "https://github.com/renova-r/GRCdata",
+    "branch": "renova-1.0.9001"
+  },
+  {
+    "package": "HDclust",
+    "url": "https://github.com/renova-r/HDclust",
+    "branch": "renova-1.0.4.9001"
+  },
+  {
+    "package": "POCRE",
+    "url": "https://github.com/renova-r/POCRE",
+    "branch": "renova-0.6.0.9001"
+  },
+  {
+    "package": "PakPMICS2018bh",
+    "url": "https://github.com/renova-r/PakPMICS2018bh",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "PakPMICS2018fs",
+    "url": "https://github.com/renova-r/PakPMICS2018fs",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "PakPMICS2018hh",
+    "url": "https://github.com/renova-r/PakPMICS2018hh",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "RZigZag",
+    "url": "https://github.com/renova-r/RZigZag",
+    "branch": "renova-0.2.1.9001"
+  },
+  {
+    "package": "SigOptR",
+    "url": "https://github.com/renova-r/SigOptR",
+    "branch": "renova-0.0.1.9001"
+  },
+  {
+    "package": "TMDb",
+    "url": "https://github.com/renova-r/TMDb",
+    "branch": "renova-1.1.9001"
+  },
+  {
+    "package": "TSMN",
+    "url": "https://github.com/renova-r/TSMN",
+    "branch": "renova-1.0.0.9001"
+  },
+  {
+    "package": "UniIsoRegression",
+    "url": "https://github.com/renova-r/UniIsoRegression",
+    "branch": "renova-0.0.0.9001"
+  },
+  {
+    "package": "adwordsR",
+    "url": "https://github.com/renova-r/adwordsR",
+    "branch": "renova-0.3.1.9001"
+  },
+  {
+    "package": "autoRasch",
+    "url": "https://github.com/renova-r/autoRasch",
+    "branch": "renova-0.2.2.9001"
   }
 ]
