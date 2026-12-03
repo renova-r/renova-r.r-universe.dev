@@ -859,5 +859,105 @@
     "package": "autoRasch",
     "url": "https://github.com/renova-r/autoRasch",
     "branch": "renova-0.2.2.9001"
+  },
+  {
+    "package": "bender",
+    "url": "https://github.com/renova-r/bender",
+    "branch": "renova-0.1.1.9001"
+  },
+  {
+    "package": "blink",
+    "url": "https://github.com/renova-r/blink",
+    "branch": "renova-1.1.0.9001"
+  },
+  {
+    "package": "brlrmr",
+    "url": "https://github.com/renova-r/brlrmr",
+    "branch": "renova-0.1.7.9001"
+  },
+  {
+    "package": "calcUnique",
+    "url": "https://github.com/renova-r/calcUnique",
+    "branch": "renova-0.1.2.9001"
+  },
+  {
+    "package": "ccmm",
+    "url": "https://github.com/renova-r/ccmm",
+    "branch": "renova-1.0.9001"
+  },
+  {
+    "package": "censusr",
+    "url": "https://github.com/renova-r/censusr",
+    "branch": "renova-0.0.4.9001"
+  },
+  {
+    "package": "checkpoint",
+    "url": "https://github.com/renova-r/checkpoint",
+    "branch": "renova-1.0.2.9001"
+  },
+  {
+    "package": "complexplus",
+    "url": "https://github.com/renova-r/complexplus",
+    "branch": "renova-2.1.9001"
+  },
+  {
+    "package": "cspec",
+    "url": "https://github.com/renova-r/cspec",
+    "branch": "renova-0.1.2.9001"
+  },
+  {
+    "package": "diffee",
+    "url": "https://github.com/renova-r/diffee",
+    "branch": "renova-1.1.0.9001"
+  },
+  {
+    "package": "dtp",
+    "url": "https://github.com/renova-r/dtp",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "flan",
+    "url": "https://github.com/renova-r/flan",
+    "branch": "renova-1.0.9001"
+  },
+  {
+    "package": "forecastSNSTS",
+    "url": "https://github.com/renova-r/forecastSNSTS",
+    "branch": "renova-1.3.0.9001"
+  },
+  {
+    "package": "gainML",
+    "url": "https://github.com/renova-r/gainML",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "highmean",
+    "url": "https://github.com/renova-r/highmean",
+    "branch": "renova-3.0.9001"
+  },
+  {
+    "package": "italy",
+    "url": "https://github.com/renova-r/italy",
+    "branch": "renova-0.1.0.9001"
+  },
+  {
+    "package": "jeek",
+    "url": "https://github.com/renova-r/jeek",
+    "branch": "renova-1.1.1.9001"
+  },
+  {
+    "package": "kriens",
+    "url": "https://github.com/renova-r/kriens",
+    "branch": "renova-0.1.9001"
+  },
+  {
+    "package": "qfasar",
+    "url": "https://github.com/renova-r/qfasar",
+    "branch": "renova-1.2.1.9001"
+  },
+  {
+    "package": "stablespec",
+    "url": "https://github.com/renova-r/stablespec",
+    "branch": "renova-0.3.0.9001"
   }
 ]
