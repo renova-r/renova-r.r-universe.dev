@@ -754,5 +754,10 @@
     "package": "SCRT",
     "url": "https://github.com/renova-r/SCRT",
     "branch": "renova-1.3.1.9001"
+  },
+  {
+    "package": "BoolFilter",
+    "url": "https://github.com/renova-r/BoolFilter",
+    "branch": "renova-1.0.0.9001"
   }
 ]
