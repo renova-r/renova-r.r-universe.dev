@@ -858,7 +858,7 @@
   {
     "package": "autoRasch",
     "url": "https://github.com/renova-r/autoRasch",
-    "branch": "renova-0.2.2.9001"
+    "branch": "renova-0.2.2.9002"
   },
   {
     "package": "bender",
@@ -893,7 +893,7 @@
   {
     "package": "checkpoint",
     "url": "https://github.com/renova-r/checkpoint",
-    "branch": "renova-1.0.2.9001"
+    "branch": "renova-1.0.2.9002"
   },
   {
     "package": "complexplus",
@@ -918,7 +918,7 @@
   {
     "package": "flan",
     "url": "https://github.com/renova-r/flan",
-    "branch": "renova-1.0.9001"
+    "branch": "renova-1.0.9002"
   },
   {
     "package": "forecastSNSTS",
@@ -943,7 +943,7 @@
   {
     "package": "jeek",
     "url": "https://github.com/renova-r/jeek",
-    "branch": "renova-1.1.1.9001"
+    "branch": "renova-1.1.1.9002"
   },
   {
     "package": "kriens",
